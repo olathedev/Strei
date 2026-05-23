@@ -1,0 +1,14 @@
+# Frontend
+frontend/.next/
+frontend/node_modules/
+frontend/.env*.local
+
+# Contract
+contract/out/
+contract/cache/
+contract/broadcast/
+contract/.env
+
+# General
+.DS_Store
+*.env
